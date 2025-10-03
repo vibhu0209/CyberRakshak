@@ -1,0 +1,1 @@
+{"model_type": "logistic_regression", "features": ["text_tfidf", "url_detector", "urgency_detector", "account_detector"], "classes": ["ham", "spam"], "exported_at": "2025-10-03T01:15:21.788784"}

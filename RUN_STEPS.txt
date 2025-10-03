@@ -1,0 +1,190 @@
+# CyberRakshak - Complete Setup & Run Guide
+
+## 🚀 Quick Start (5 Minutes)
+
+### Prerequisites
+- **Python 3.11/3.12** (or 3.13 with updated requirements.txt)
+- **Node.js 18/20 LTS**
+- **Android Studio** (for native SMS access)
+- **Expo CLI**: `npm install -g @expo/cli`
+
+### 1️⃣ Start Backend (Terminal 1)
+```bash
+cd CyberRakshak/backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+python -m uvicorn main:app --reload --host 0.0.0.0 --port 8000
+```
+✅ Backend running at: http://localhost:8000
+
+### 2️⃣ Start Mobile App (Terminal 2)
+```bash
+cd CyberRakshak/mobile
+npm install
+npx expo install
+npx expo start -c
+```
+✅ Scan QR code with Expo Go app
+
+### 3️⃣ Enable Native Features (Optional)
+For SMS scanning and voice features:
+```bash
+npx expo prebuild -p android
+npx expo run:android
+```
+
+---
+
+## 🔧 Detailed Setup
+
+### Backend Setup
+1. **Create Virtual Environment**
+   ```bash
+   cd CyberRakshak/backend
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   ```
+
+2. **Install Dependencies**
+   ```bash
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+   ```
+
+3. **Start Server**
+   ```bash
+   python -m uvicorn main:app --reload --host 0.0.0.0 --port 8000
+   ```
+
+### Mobile Setup
+1. **Install Dependencies**
+   ```bash
+   cd CyberRakshak/mobile
+   npm install
+   npx expo install
+   ```
+
+2. **Start Development Server**
+   ```bash
+   npx expo start -c
+   ```
+
+3. **Run on Device**
+   - Install Expo Go app
+   - Scan QR code
+   - Or use: `npx expo run:android` for native build
+
+### Android Studio Setup (For Native Features)
+1. **Install Android Studio** (Narwhal 2025.1.3+)
+2. **SDK Manager**:
+   - SDK Platforms: Android 15 (API 35)
+   - SDK Tools: Platform-Tools, Build-Tools, Emulator, Command-line Tools
+3. **Set Environment Variables** (PowerShell as Admin):
+   ```powershell
+   setx ANDROID_HOME "C:\Users\Vaibhab\AppData\Local\Android\Sdk"
+   setx ANDROID_SDK_ROOT "C:\Users\Vaibhab\AppData\Local\Android\Sdk"
+   setx PATH "%PATH%;%ANDROID_HOME%\platform-tools;%ANDROID_HOME%\emulator;%ANDROID_HOME%\cmdline-tools\latest\bin"
+   ```
+4. **Set JDK** (for CLI sessions):
+   ```powershell
+   $env:JAVA_HOME="C:\Program Files\Android\Android Studio\jbr"
+   $env:PATH="$env:JAVA_HOME\bin;$env:PATH"
+   ```
+
+---
+
+## 🎯 Features Available
+
+### With Expo Go (Basic)
+- ✅ Multi-language UI (11 languages)
+- ✅ AI Assistant chatbot
+- ✅ Fraud detection (online)
+- ✅ Voice features (limited)
+- ✅ Modern UI with react-native-paper
+
+### With Dev Build (Full Features)
+- ✅ All Expo Go features
+- ✅ Real SMS scanning
+- ✅ Native voice recognition
+- ✅ Offline fraud detection
+- ✅ Push notifications
+
+---
+
+## 🔧 Configuration
+
+### API Configuration
+Edit `mobile/src/services/FraudDetectionService.js`:
+```javascript
+const API_BASE_URL = 'http://YOUR_PC_LAN_IP:8000';
+```
+
+### Android Permissions
+On first run, grant:
+- SMS access
+- Phone access
+- Microphone access
+
+---
+
+## 🚨 Troubleshooting
+
+### Backend Issues
+- **uvicorn not found**: Use `python -m uvicorn`
+- **Python 3.13 issues**: Check requirements.txt compatibility
+- **Port 8000 busy**: Change port in uvicorn command
+
+### Mobile Issues
+- **Expo Go limitations**: Use dev build for native features
+- **ADB not found**: Check ANDROID_HOME in PATH
+- **Gradle stuck**: 
+  ```bash
+  taskkill /F /IM java.exe /T
+  cd mobile/android
+  ./gradlew clean
+  npx expo run:android
+  ```
+- **No device**: Start Android Studio → Device Manager → Create AVD
+
+### Dependencies
+- **Missing packages**: Run `npm install` in mobile folder
+- **Expo issues**: Run `npx expo install` to sync versions
+
+---
+
+## 📱 App Features
+
+### AI Assistant
+- Free fraud analysis
+- Cyber security tips
+- Emergency contacts
+- Multi-language support
+- Quick action buttons
+
+### Fraud Detection
+- Real-time SMS scanning
+- 11+ language support
+- Offline capability
+- Confidence scoring
+- Community reporting
+
+### Voice Features
+- Speech-to-text
+- Text-to-speech
+- Multi-language voice alerts
+- Voice commands
+
+---
+
+## 🛑 Stop Services
+Press `CTRL+C` in each terminal window to stop services.
+
+---
+
+## 📞 Support
+- **Cyber Crime Helpline**: 1930
+- **Police**: 100
+- **Women Helpline**: 181
+- **Child Helpline**: 1098

@@ -1,0 +1,60 @@
+{
+  "app": {
+    "title": "CyberRakshak",
+    "subtitle": "Cyber Safety for India"
+  },
+  "home": {
+    "enterMessage": "Enter message",
+    "senderOptional": "Sender Number (Optional)",
+    "analyze": "Analyze Message",
+    "scanSms": "Scan SMS",
+    "recent": "Recent Messages",
+    "close": "Close",
+    "analyzeAll": "Analyze All Messages",
+    "noMessages": "No messages found",
+    "loading": "Loading...",
+    "fraudDetected": "Fraud Detected!",
+    "safeMessage": "Safe Message",
+    "analyzing": "Analyzing..."
+  },
+  "language": {
+    "select": "Select Language"
+  },
+  "voice": {
+    "speak": "Speak to Analyze",
+    "listening": "Listening...",
+    "tapToSpeak": "Tap to speak"
+  },
+  "navigation": {
+    "home": "Home",
+    "history": "History",
+    "report": "Report",
+    "settings": "Settings"
+  },
+  "common": {
+    "error": "Error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "ok": "OK",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "ai": {
+    "welcome": "Hello! I'm your CyberRakshak AI Assistant. I can help you with fraud detection, cyber security tips, and answer your questions about suspicious messages. How can I help you today?",
+    "subtitle": "Your Cyber Security Helper",
+    "inputPlaceholder": "Ask me anything about cyber security...",
+    "typing": "AI is typing...",
+    "error": "Sorry, I'm having trouble right now. Please try again later.",
+    "quickActions": {
+      "analyze": "Analyze SMS",
+      "analyzePrompt": "Help me analyze this suspicious SMS message",
+      "tips": "Security Tips",
+      "tipsPrompt": "Give me some cyber security tips",
+      "report": "Report Fraud",
+      "reportPrompt": "How do I report a fraud case?",
+      "help": "Get Help",
+      "helpPrompt": "I need help with something"
+    }
+  }
+}
+
